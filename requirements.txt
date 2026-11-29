@@ -1,0 +1,13 @@
+scikit-learn
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+joblib
+requests
+beautifulsoup4
+pyvi
+# Chỉ cần nếu chạy phobert_finetune.py (tùy chọn):
+# torch
+# transformers
